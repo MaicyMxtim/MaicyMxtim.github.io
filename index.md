@@ -176,6 +176,24 @@ layout: default
 </p>
 </article>
 
+<h2 id="data-analysis">Data analysis projects</h2>
+
+<article class="project reveal">
+<p class="role">Open government data · Python</p>
+<h3><a href="social-care/adult-variation/">Social Care Intelligence: Adult Social Care Variation</a></h3>
+<p>Compares long-term adult social care support rates across 153 English councils using open government data, with funnel plots and a negative binomial model.</p>
+<ul class="stack"><li>Python</li><li>statsmodels</li><li>SciPy</li><li>GeoPandas</li><li>pytest</li></ul>
+<p class="links"><a href="social-care/adult-variation/">Read the findings →</a></p>
+</article>
+
+<article class="project reveal">
+<p class="role">Open government data · Python</p>
+<h3><a href="social-care/childrens-workforce/">Social Care Intelligence: Children's Social Work Workforce</a></h3>
+<p>Tracks children's social work staffing across 151 English councils from 2017 to 2025, with fixed-effects regression and k-means clustering.</p>
+<ul class="stack"><li>Python</li><li>linearmodels</li><li>scikit-learn</li><li>lifelines</li><li>pytest</li></ul>
+<p class="links"><a href="social-care/childrens-workforce/">Read the findings →</a></p>
+</article>
+
 <h2>Engineering philosophy</h2>
 
 <div class="reveal">
