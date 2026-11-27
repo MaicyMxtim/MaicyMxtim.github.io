@@ -22,6 +22,20 @@ Variation remains after these factors are accounted for, with councils supportin
 
 Councils in England support very different shares of their adult population. Part of the difference is expected, because populations differ in age and deprivation and councils differ in how easily they recruit care workers. The findings below show how much variation remains once those factors are taken into account.
 
+## Data
+
+All sources are open government data, published under the Open Government Licence v3.0 (the Skills for Care estimates are free to reuse with attribution). The analysis covers all 153 upper tier councils in England responsible for adult social care.
+
+<table>
+<caption>Table 1. Data sources</caption>
+<tr><th>Source</th><th>Publisher</th><th>Provides</th></tr>
+<tr><td>Client level data, long-term support and assessments, to March 2026</td><td>DHSC</td><td>Adults receiving long-term support and assessments completed, by council</td></tr>
+<tr><td>Mid-2024 population estimates</td><td>ONS</td><td>Population by single year of age</td></tr>
+<tr><td>Indices of deprivation 2019</td><td>MHCLG</td><td>Average deprivation score</td></tr>
+<tr><td>ASC-WDS local area estimates 2024/25</td><td>Skills for Care</td><td>Care workforce vacancy rate</td></tr>
+<tr><td>Counties and unitary authorities, December 2023</td><td>ONS Open Geography</td><td>Boundaries for the maps</td></tr>
+</table>
+
 ## Findings
 
 ### Scale of variation
@@ -40,7 +54,7 @@ On chance alone, 125 of 153 councils would sit outside the expected range. Allow
 Deprivation and the share of adults aged 65 and over are both associated with higher support rates. The care workforce vacancy rate is not. Vacancy pressure is often offered as an explanation for differences between councils, and the data gives that explanation no support.
 
 <table>
-<caption>Table 1. Change in the support rate for a one standard deviation rise in each factor</caption>
+<caption>Table 2. Change in the support rate for a one standard deviation rise in each factor</caption>
 <tr><th>Factor</th><th>Rate ratio</th><th>95% interval</th></tr>
 <tr><td>Share of adults aged 65 and over</td><td>1.086</td><td>1.062 to 1.110</td></tr>
 <tr><td>Deprivation score</td><td>1.159</td><td>1.136 to 1.183</td></tr>

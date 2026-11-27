@@ -22,6 +22,21 @@ Within a council, a one percentage point rise in the agency rate is followed by 
 
 A council that cannot keep its social workers is often treated as being at risk, and agency reliance in particular is read as a warning sign. That belief informs decisions about intervention and improvement support. The findings below show whether open data supports it.
 
+## Data
+
+All sources are open government data published under the Open Government Licence v3.0. The data covers 151 councils from 2017 to 2025, 1,349 council years in total.
+
+<table>
+<caption>Table 1. Data sources</caption>
+<tr><th>Source</th><th>Publisher</th><th>Provides</th></tr>
+<tr><td>Children's social work workforce, 2017 to 2025</td><td>DfE</td><td>Turnover, vacancies, agency use, caseload, sickness absence</td></tr>
+<tr><td>Children in need census</td><td>DfE</td><td>Re-referrals, repeat protection plans</td></tr>
+<tr><td>Children looked after in England</td><td>DfE</td><td>Children with three or more placements</td></tr>
+<tr><td>Local authority inspection outcomes to March 2026</td><td>Ofsted</td><td>Inspection dates and grades</td></tr>
+<tr><td>Indices of deprivation 2019</td><td>MHCLG</td><td>Average deprivation score</td></tr>
+<tr><td>Mid-2024 population estimates</td><td>ONS</td><td>Population aged 0 to 17</td></tr>
+</table>
+
 ## Findings
 
 ### Agency reliance and turnover
@@ -38,7 +53,7 @@ Agency use peaked in 2023 at 19.3 per cent of the workforce and stood at 14.8 pe
 Of 153 councils followed from their first inspection, 24 were downgraded and 129 were not. None of the five measures changes the risk of a downgrade, because every interval includes 1.00. This is a null result, and an effect of moderate size could still escape detection with so few downgrades.
 
 <table>
-<caption>Table 1. Risk of a downgrade, by previous year measure</caption>
+<caption>Table 2. Risk of a downgrade, by previous year measure</caption>
 <tr><th>Measure</th><th>Hazard ratio</th><th>95% interval</th></tr>
 <tr><td>Agency rate</td><td>1.001</td><td>0.978 to 1.024</td></tr>
 <tr><td>Turnover rate</td><td>1.007</td><td>0.973 to 1.043</td></tr>
